@@ -2,10 +2,6 @@
 
 Offline-first fee tracking and one-click WhatsApp reminder Progressive Web App (PWA) built for gyms, fitness clubs, and coaching academies in Pakistan.
 
-## Live Demo
-
-- **Web App:** [https://fluffy-sunburst-ee50d7.netlify.app/](https://fluffy-sunburst-ee50d7.netlify.app/)
-- **Demo Data:** Includes synthetic sample members, batches, and payment history (`IronPulse Fitness Club` – `Rawalpindi Branch`) so you can test immediately without entering real records.
 
 ## Key Features
 
